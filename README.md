@@ -1,2 +1,3 @@
-# mc-option-pricer
-Monte Carlo option pricer in Python: European option, variance reduction, greeks and autocall.
+# Monte Carlo Option Pricer
+
+Work in progress. See Part D of the course for the README template.
